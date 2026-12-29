@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm André Lopes</title>
+  <desc id="desc">Back-End Developer focused on data platforms, next to an animated pipeline: ingest, validate, transform, serve and observe.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#12283f"/>
+    </linearGradient>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="620" y1="0" x2="840" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="name" gradientUnits="userSpaceOnUse" x1="44" y1="0" x2="400" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" opacity=".07"/>
+    </pattern>
+    <clipPath id="card"><rect width="1000" height="280" rx="16"/></clipPath>
+  </defs>
+
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .box { fill: #0d1929; stroke: #34d399; stroke-width: 1.5; animation: run 7s infinite; }
+    .step { fill: #e2e8f0; font-size: 14px; font-weight: 600; text-anchor: middle; }
+    .tool { fill: #8fa3bd; font-size: 12px; text-anchor: middle; }
+    .edge { fill: none; stroke: url(#accent); stroke-width: 2; stroke-dasharray: 5 6; animation: flow 1s linear infinite; }
+    .tag { fill: #67e8f9; font-size: 15px; opacity: 0; animation: tag 12s infinite; }
+    .tag.first { opacity: 1; }
+    .live { fill: #34d399; animation: pulse 1.8s ease-in-out infinite; }
+
+    @keyframes run { 0%, 100% { stroke: #2c3e57; } 8%, 20% { stroke: #22d3ee; } 30%, 88% { stroke: #34d399; } }
+    @keyframes flow { to { stroke-dashoffset: -11; } }
+    @keyframes tag { 0% { opacity: 0; } 4%, 30% { opacity: 1; } 34%, 100% { opacity: 0; } }
+    @keyframes pulse { 50% { opacity: .3; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1000" height="280" fill="url(#bg)"/>
+    <rect width="1000" height="280" fill="url(#dots)"/>
+    <ellipse cx="730" cy="150" rx="380" ry="210" fill="url(#glow)"/>
+  </g>
+
+  <text x="44" y="88" font-size="21" fill="#94a3b8">Hi, I'm</text>
+  <text x="42" y="142" font-size="54" font-weight="700" fill="url(#name)">André Lopes</text>
+  <text x="44" y="180" font-size="21" fill="#e2e8f0">Back-End Developer · Data Platforms</text>
+  <text class="mono tag first" x="44" y="224">&gt; pipelines with Airflow and Databricks</text>
+  <text class="mono tag" x="44" y="224" style="animation-delay: 4s">&gt; Python APIs and automation</text>
+  <text class="mono tag" x="44" y="224" style="animation-delay: 8s">&gt; AI agents with CrewAI and MCP</text>
+
+  <rect x="500" y="40" width="460" height="200" rx="12" fill="#0a1424" fill-opacity=".72" stroke="#24364e"/>
+  <path d="M500 74H960" stroke="#24364e"/>
+  <text class="mono" x="518" y="62" font-size="13" fill="#94a3b8">dag_id: andre_lopes</text>
+  <circle class="live" cx="880" cy="57.500" r="4"/>
+  <text class="mono" x="892" y="62" font-size="13" fill="#94a3b8">running</text>
+
+  <path class="edge" d="M632 157C652 157 652 116 672 116"/>
+  <path class="edge" d="M632 157C652 157 652 198 672 198"/>
+  <path class="edge" d="M788 116H828"/>
+  <path class="edge" d="M788 198C808 198 808 116 828 116"/>
+  <path class="edge" d="M788 198H828"/>
+
+  <rect class="box" x="516" y="131" width="116" height="52" rx="10"/>
+  <text class="mono step" x="574" y="154">ingest</text>
+  <text class="mono tool" x="574" y="171">python</text>
+
+  <rect class="box" x="672" y="90" width="116" height="52" rx="10" style="animation-delay: .9s"/>
+  <text class="mono step" x="730" y="113">validate</text>
+  <text class="mono tool" x="730" y="130">pydantic</text>
+
+  <rect class="box" x="672" y="172" width="116" height="52" rx="10" style="animation-delay: 1.2s"/>
+  <text class="mono step" x="730" y="195">transform</text>
+  <text class="mono tool" x="730" y="212">databricks</text>
+
+  <rect class="box" x="828" y="90" width="116" height="52" rx="10" style="animation-delay: 2.1s"/>
+  <text class="mono step" x="886" y="113">serve</text>
+  <text class="mono tool" x="886" y="130">fastapi</text>
+
+  <rect class="box" x="828" y="172" width="116" height="52" rx="10" style="animation-delay: 2.4s"/>
+  <text class="mono step" x="886" y="195">observe</text>
+  <text class="mono tool" x="886" y="212">datadog</text>
+</svg>
