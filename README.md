@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-andre-lopes.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://andrelopesportfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=vercel&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/andr%C3%A9-peixoto-lopes/"><img alt="LinkedIn" src="./assets/linkedin.svg"></a>
   <a href="mailto:andrepeixotocontato@hotmail.com"><img alt="Email" src="./assets/email.svg"></a>
 </p>
